@@ -113,7 +113,7 @@
                 <div class="alert alert-success shadow-sm">
                     <h5 class="alert-heading mb-3">✅ Análisis Disponible</h5>
                     <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
-                        <a href="/api/reporte/excel/" class="btn btn-success btn-lg fw-bold">
+                        <a href="#" id="btnDownloadExcel" class="btn btn-success btn-lg fw-bold">
                             <i class="bi bi-file-earmark-excel"></i> Descargar Excel Detallado
                         </a>
                         <button onclick="location.reload()" class="btn btn-outline-success btn-lg">
@@ -147,7 +147,7 @@ document.getElementById('uploadForm').addEventListener('submit', async function(
         statusText: document.getElementById('statusText'),
         percentText: document.getElementById('percentText'),
         errorContainer: document.getElementById('errorContainer'),
-        errorMsg: document.getElementById('errorMsg'), // Referencia directa al texto de error
+        errorMsg: document.getElementById('errorMsg'),
         resultsSection: document.getElementById('resultsSection'),
         // DOM Values
         valSemanas: document.getElementById('val-semanas'),
@@ -158,17 +158,18 @@ document.getElementById('uploadForm').addEventListener('submit', async function(
         cardConservacion: document.getElementById('card-conservacion'),
         valSemanasRestantes: document.getElementById('val-semanas-restantes'),
         lastUpdateLabel: document.getElementById('lastUpdateLabel'),
-        jsDate: document.getElementById('jsDate')
+        jsDate: document.getElementById('jsDate'),
+        // NUEVO: Referencia al botón de descarga
+        btnDownloadExcel: document.getElementById('btnDownloadExcel') 
     };
 
-    // 🛑 VALIDACIÓN 1: TAMAÑO DE ARCHIVO (Frontend)
-    // 10 MB = 10 * 1024 * 1024 bytes
+    // 🛑 VALIDACIÓN 1: TAMAÑO DE ARCHIVO
     const MAX_SIZE = 10 * 1024 * 1024; 
     const archivo = ui.fileInput.files[0];
 
     if (archivo.size > MAX_SIZE) {
         showError("⚠️ El archivo es demasiado pesado. El límite es de 10 MB.");
-        return; // Detenemos todo aquí. No se envía nada al servidor.
+        return;
     }
 
     // Reset UI
@@ -186,12 +187,15 @@ document.getElementById('uploadForm').addEventListener('submit', async function(
     formData.append('archivo_pdf', archivo);
 
     try {
+        // 1. Subida inicial (POST)
         const response = await fetch('/api/reporte/', { method: 'POST', body: formData });
         const data = await response.json();
 
         if (!response.ok) throw new Error(data.message || "Error al subir");
 
         const taskId = data.task_id;
+        // Opcional: Podríamos guardar data.report_uid aquí, pero mejor esperamos la confirmación de Celery
+        
         updateProgress(30, "Analizando PDF en el servidor...");
         pollStatus(taskId);
 
@@ -215,15 +219,17 @@ document.getElementById('uploadForm').addEventListener('submit', async function(
                     clearInterval(interval);
                     updateProgress(100, "¡Finalizado!");
                     ui.progressBar.className = "progress-bar bg-success";
-                    await fetchAndFillData();
+                    
+                    // --- AQUÍ ESTÁ LA MAGIA ---
+                    // El backend nos devuelve: { ..., "result": { "uid": "abc-123", ... } }
+                    // Extraemos ese UID para poder pedir los datos
+                    const reportUid = task.result.uid; // <--- CAPTURAMOS EL UID
+                    
+                    await fetchAndFillData(reportUid); // <--- SE LO PASAMOS A LA FUNCIÓN
                 } 
                 else if (task.status === 'FAILURE') {
                     clearInterval(interval);
-                    // 🛑 VALIDACIÓN 2: LEER ERROR DEL BACKEND
-                    // Aquí leemos el mensaje específico que manda Celery (ej: "No es un reporte válido")
-                    let mensajeError = task.error || "Error desconocido en el procesamiento.";
-                    
-                    // Limpiamos un poco el mensaje si viene sucio de Python
+                    let mensajeError = task.error || "Error desconocido.";
                     if (mensajeError.includes("ValueError")) {
                         mensajeError = mensajeError.replace("ValueError:", "").trim();
                     }
@@ -235,14 +241,18 @@ document.getElementById('uploadForm').addEventListener('submit', async function(
                 }
             } catch (e) {
                 clearInterval(interval);
-                showError("Error de conexión con el servidor.");
+                showError("Error de conexión verificando estado.");
             }
         }, 1000);
     }
 
-    async function fetchAndFillData() {
+    // AHORA RECIBE EL UID COMO ARGUMENTO
+    async function fetchAndFillData(uid) { 
         try {
-            const res = await fetch('/api/reporte/json/');
+            // USAMOS LA RUTA DINÁMICA CON EL UID
+            const res = await fetch(`/api/reporte/${uid}/json/`); // <--- RUTA CORREGIDA
+            if (!res.ok) throw new Error("No se encontró el reporte generado.");
+            
             const data = await res.json();
 
             // Populate Cards
@@ -250,7 +260,7 @@ document.getElementById('uploadForm').addEventListener('submit', async function(
             const formatter = new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN' });
             ui.valSalario.textContent = formatter.format(data.salario_promedio);
 
-            // Colores Dinámicos
+            // Lógica de colores (Igual que antes)
             if (data.derecho_a_pension) {
                 ui.valPension.textContent = "SI";
                 ui.cardPension.className = "card text-white bg-success h-100 shadow border-0";
@@ -268,6 +278,7 @@ document.getElementById('uploadForm').addEventListener('submit', async function(
             }
             ui.valSemanasRestantes.textContent = data.semanas_conservacion_de_derechos;
 
+            // ACTUALIZAR FECHA
             if (ui.lastUpdateLabel) {
                 ui.lastUpdateLabel.classList.remove('d-none');
                 if (ui.jsDate) {
@@ -276,6 +287,13 @@ document.getElementById('uploadForm').addEventListener('submit', async function(
                 } else {
                      ui.lastUpdateLabel.innerHTML = '<i class="bi bi-clock-history"></i> Última actualización: Hace un momento';
                 }
+            }
+
+            // --- ACTUALIZAR BOTÓN DE EXCEL ---
+            // Le ponemos la URL correcta con el UID para que descargue ESE archivo
+            if (ui.btnDownloadExcel) {
+                ui.btnDownloadExcel.href = `/api/reporte/${uid}/excel/`; // <--- LINK DINÁMICO
+                ui.btnDownloadExcel.classList.remove('disabled');
             }
 
             setTimeout(() => {
@@ -287,14 +305,15 @@ document.getElementById('uploadForm').addEventListener('submit', async function(
             }, 500);
 
         } catch (e) {
-            showError("No se pudieron cargar los datos finales.");
+            console.error(e);
+            showError("Error al cargar los datos visuales: " + e.message);
         }
     }
 
     function showError(msg) {
         ui.progressContainer.classList.add('d-none');
         ui.errorContainer.classList.remove('d-none');
-        ui.errorMsg.textContent = msg; // Actualizamos el texto del error
+        ui.errorMsg.textContent = msg;
         ui.btnUpload.disabled = false;
         ui.btnText.textContent = "Reintentar";
         ui.btnSpinner.classList.add('d-none');

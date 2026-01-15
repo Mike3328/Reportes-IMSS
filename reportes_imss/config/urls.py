@@ -16,8 +16,8 @@ urlpatterns = [
     path("reportes/descargar/", descargar_excel, name="descargar_excel"),
     path("api/reporte/", upload_reporte_api, name="api_reporte"),
     path("api/status/<str:task_id>/", check_task_status, name="api_check_status"),
-    path("api/reporte/json/", get_reporte_json, name="api_get_json"),
-    path("api/reporte/excel/", get_reporte_excel, name="api_get_excel"),
+    path("api/reporte/<str:uid>/json/", get_reporte_json, name="api_get_json"),
+    path("api/reporte/<str:uid>/excel/", get_reporte_excel, name="api_get_excel"),
     path("", TemplateView.as_view(template_name="pages/home.html"), name="home"),
     path(
         "about/",

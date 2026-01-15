@@ -13,37 +13,63 @@ from openpyxl.utils import get_column_letter
 from openpyxl.styles import numbers
 
 class Command(BaseCommand):
-    help = 'Ejecuta la tubería completa: PDF -> CSV Diario -> Cálculos -> Excel Final'
+    help = 'Ejecuta el Pipeline completo: PDF -> CSV Diario -> Cálculos -> Excel Final'
+
+    def add_arguments(self, parser):
+        # Argumento obligatorio para aislar la ejecución
+        parser.add_argument(
+            '--uid', 
+            type=str, 
+            required=True, 
+            help='UUID único del reporte para evitar colisiones'
+        )
+        # Opcional: Si quieres pasar la fecha de nacimiento por comando
+        parser.add_argument(
+            '--birthdate',
+            type=str,
+            help='Fecha de nacimiento YYYY-MM-DD'
+        )
 
     # ==========================================
     # PUNTO DE ENTRADA (Manejador principal)
     # ==========================================
     def handle(self, *args, **kwargs):
-        self.stdout.write("🚀 Iniciando pipeline de análisis de pensiones...")
+        uid = kwargs['uid']  # Recibimos el UUID
+        self.stdout.write(f"🚀 Iniciando pipeline para reporte {uid}...")
 
-        # --- 1. DEFINICIÓN DE RUTAS (El Mapa Completo) ---
-        base_dir = settings.BASE_DIR
-        data_dir = os.path.join(base_dir, "reportes", "data")
+        # --- 1. DEFINICIÓN DE RUTAS DINÁMICAS (Fix del Bug) ---
+        # Usamos MEDIA_ROOT para archivos generados, no BASE_DIR (buena práctica Django)
+        # Estructura: /media/reportes/<UUID>/
+        base_report_dir = os.path.join(settings.MEDIA_ROOT, 'reportes', uid)
+
+        # Crear la carpeta única si no existe (aunque la View ya debería haberlo hecho)
+        os.makedirs(base_report_dir, exist_ok=True)
         
-        # Aquí aseguramos que TODAS las claves que usas en tus funciones existan
+        # Mapa de archivos apuntando a la carpeta aislada
         self.files = {
-            "pdf_fuente": os.path.join(data_dir, "fuente.pdf"),
-            "csv_crudo": os.path.join(data_dir, "tabula_output.csv"),
-            "csv_salarios": os.path.join(data_dir, "salarios_limpios.csv"),
-            "csv_diario": os.path.join(data_dir, "salarios_diarios.csv"),    # <--- Faltaba en tu handle original
-            "txt_500_semanas": os.path.join(data_dir, "status_500.txt"),     # <--- Faltaba en tu handle original
-            "json_resumen": os.path.join(data_dir, "concentracion_mensual_anual.json"), # <--- Unificamos nombre
-            "excel_final": os.path.join(data_dir, "final.xlsx")
+            # Asumimos que la View guardó el PDF aquí con este nombre
+            "pdf_fuente": os.path.join(base_report_dir, "fuente.pdf"),
+            
+            # Todos los temporales viven en la carpeta del UUID
+            "csv_crudo": os.path.join(base_report_dir, "tabula_output.csv"),
+            "csv_salarios": os.path.join(base_report_dir, "salarios_limpios.csv"),
+            "csv_diario": os.path.join(base_report_dir, "salarios_diarios.csv"),
+            "txt_500_semanas": os.path.join(base_report_dir, "status_500.txt"),
+            "json_resumen": os.path.join(base_report_dir, "concentracion_mensual_anual.json"),
+            
+            # El Excel final también vive aquí
+            "excel_final": os.path.join(base_report_dir, "final.xlsx")
         }
         
-        # IMPORTANTE: Sin try/except para que los errores de validación suban a la vista
-        # Llamamos a TUS funciones con TUS nombres originales
-        self.step_1_extraction()     
-        self.step_2_daily_expansion()  # Recuperamos tu función lógica
-        self.step_3_calculations()     # Recuperamos tu función lógica
-        self.step_4_excel_generation() # Recuperamos tu función con OpenPyXL
+        self.stdout.write(f"📂 Trabajando en directorio aislado: {base_report_dir}")
         
-        self.stdout.write(self.style.SUCCESS("✅ PROCESO COMPLETADO EXITOSAMENTE"))
+        # --- EJECUCIÓN DEL PIPELINE (Sin cambios en la lógica interna) ---
+        self.step_1_extraction()     
+        self.step_2_daily_expansion()  
+        self.step_3_calculations()     
+        self.step_4_excel_generation() 
+        
+        self.stdout.write(self.style.SUCCESS(f"✅ PROCESO {uid} COMPLETADO EXITOSAMENTE"))
 
     # ==========================================
     # LÓGICA PASO 1: EXTRACCIÓN (PDF -> CSV) + VALIDACIÓN
