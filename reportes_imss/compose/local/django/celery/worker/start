@@ -1,0 +1,8 @@
+#!/bin/bash
+
+set -o errexit
+set -o pipefail
+set -o nounset
+
+# Ejecutamos Celery directamente sin 'watchfiles' para evitar el error de memoria en WSL
+celery -A config.celery_app worker -l info

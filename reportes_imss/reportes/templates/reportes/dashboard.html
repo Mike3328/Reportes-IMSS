@@ -1,0 +1,304 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-5">
+    
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h1 class="fw-bold mb-0">📊 Tablero de Pensiones IMSS</h1>
+            <p class="text-muted mb-0">Sistema de análisis y proyección de pensiones Ley 73/97</p>
+            
+            {% if existe_reporte and ultima_actualizacion %}
+                <small class="text-muted" id="lastUpdateLabel">
+                    <i class="bi bi-clock-history"></i> Última actualización: {{ ultima_actualizacion|date:"d M Y, H:i" }}
+                </small>
+            {% else %}
+                <small class="text-muted d-none" id="lastUpdateLabel">
+                    <i class="bi bi-clock-history"></i> Última actualización: <span id="jsDate">Justo ahora</span>
+                </small>
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="card shadow-sm mb-4 border-light bg-light" id="uploadCard">
+        <div class="card-body">
+            <h5 class="card-title text-secondary mb-3">
+                <i class="bi bi-cloud-upload"></i> Cargar Nuevo Análisis
+            </h5>
+            
+            <form id="uploadForm" class="row g-3 align-items-end">
+                <div class="col-md-9">
+                    <label for="pdfFile" class="form-label fw-bold text-muted small">Selecciona tu reporte (PDF)</label>
+                    <input class="form-control" type="file" id="pdfFile" accept=".pdf" required>
+                </div>
+                <div class="col-md-3">
+                    <button type="submit" class="btn btn-primary w-100 fw-bold" id="btnUpload">
+                        <span id="btnText">🚀 Procesar</span>
+                        <span id="btnSpinner" class="spinner-border spinner-border-sm d-none" role="status" aria-hidden="true"></span>
+                    </button>
+                </div>
+            </form>
+
+            <div id="progressContainer" class="mt-4 d-none">
+                <div class="d-flex justify-content-between mb-1">
+                    <span id="statusText" class="small text-muted">Iniciando motor de análisis...</span>
+                    <span id="percentText" class="small fw-bold text-primary">0%</span>
+                </div>
+                <div class="progress" style="height: 15px;">
+                    <div id="progressBar" class="progress-bar progress-bar-striped progress-bar-animated bg-primary" role="progressbar" style="width: 0%"></div>
+                </div>
+            </div>
+
+            <div id="errorContainer" class="alert alert-danger mt-3 d-none">
+                <i class="bi bi-exclamation-triangle-fill"></i> <span id="errorMsg">Error desconocido</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="resultsSection" class="{% if not existe_reporte %}d-none{% endif %} animate__animated animate__fadeIn">
+        
+        <div class="row g-4 mb-5">
+            
+            <div class="col-md-3">
+                <div class="card text-white bg-primary h-100 shadow border-0">
+                    <div class="card-header bg-primary border-bottom border-light border-opacity-25">Semanas Cotizadas</div>
+                    <div class="card-body text-center d-flex flex-column justify-content-center">
+                        <h2 class="display-4 fw-bold" id="val-semanas">{{ semanas_acumuladas|default:"---" }}</h2>
+                        <p class="card-text opacity-75">Semanas Totales</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-white bg-info h-100 shadow border-0">
+                    <div class="card-header bg-info border-bottom border-light border-opacity-25">Salario Promedio (5 años)</div>
+                    <div class="card-body text-center d-flex flex-column justify-content-center">
+                        <h2 class="display-6 fw-bold" id="val-salario">${{ salario_promedio|default:"---" }}</h2>
+                        <p class="card-text opacity-75">MXN Diarios</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-white {% if derecho_a_pension %}bg-success{% else %}bg-danger{% endif %} h-100 shadow border-0" id="card-pension">
+                    <div class="card-header border-bottom border-light border-opacity-25">Derecho a Pensión</div>
+                    <div class="card-body text-center d-flex flex-column justify-content-center">
+                        <h2 class="display-6 fw-bold" id="val-pension">
+                            {% if existe_reporte %}
+                                {% if derecho_a_pension %}SI{% else %}NO{% endif %}
+                            {% else %}---{% endif %}
+                        </h2>
+                        <p class="card-text opacity-75">Mayor a 500 semanas</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-white {% if conservacion_derechos %}bg-success{% else %}bg-warning{% endif %} h-100 shadow border-0" id="card-conservacion">
+                    <div class="card-header border-bottom border-light border-opacity-25">Conservación Derechos</div>
+                    <div class="card-body text-center d-flex flex-column justify-content-center">
+                        <h3 class="fw-bold" id="val-conservacion">
+                            {% if existe_reporte %}
+                                {% if conservacion_derechos %}VIGENTE{% else %}VENCIDA{% endif %}
+                            {% else %}---{% endif %}
+                        </h3>
+                        <p class="card-text opacity-75"><span id="val-semanas-restantes">{{ semanas_conservacion|default:"--" }}</span> semanas restantes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-6 text-center">
+                <div class="alert alert-success shadow-sm">
+                    <h5 class="alert-heading mb-3">✅ Análisis Disponible</h5>
+                    <div class="d-grid gap-2 d-sm-flex justify-content-sm-center">
+                        <a href="/api/reporte/excel/" class="btn btn-success btn-lg fw-bold">
+                            <i class="bi bi-file-earmark-excel"></i> Descargar Excel Detallado
+                        </a>
+                        <button onclick="location.reload()" class="btn btn-outline-success btn-lg">
+                            <i class="bi bi-arrow-repeat"></i> Nuevo Análisis
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<br><br>
+<br><br>
+<br><br>
+
+
+<script>
+document.getElementById('uploadForm').addEventListener('submit', async function(e) {
+    e.preventDefault();
+    
+    // UI Elements
+    const ui = {
+        fileInput: document.getElementById('pdfFile'),
+        btnUpload: document.getElementById('btnUpload'),
+        btnText: document.getElementById('btnText'),
+        btnSpinner: document.getElementById('btnSpinner'),
+        progressContainer: document.getElementById('progressContainer'),
+        progressBar: document.getElementById('progressBar'),
+        statusText: document.getElementById('statusText'),
+        percentText: document.getElementById('percentText'),
+        errorContainer: document.getElementById('errorContainer'),
+        errorMsg: document.getElementById('errorMsg'), // Referencia directa al texto de error
+        resultsSection: document.getElementById('resultsSection'),
+        // DOM Values
+        valSemanas: document.getElementById('val-semanas'),
+        valSalario: document.getElementById('val-salario'),
+        valPension: document.getElementById('val-pension'),
+        cardPension: document.getElementById('card-pension'),
+        valConservacion: document.getElementById('val-conservacion'),
+        cardConservacion: document.getElementById('card-conservacion'),
+        valSemanasRestantes: document.getElementById('val-semanas-restantes'),
+        lastUpdateLabel: document.getElementById('lastUpdateLabel'),
+        jsDate: document.getElementById('jsDate')
+    };
+
+    // 🛑 VALIDACIÓN 1: TAMAÑO DE ARCHIVO (Frontend)
+    // 10 MB = 10 * 1024 * 1024 bytes
+    const MAX_SIZE = 10 * 1024 * 1024; 
+    const archivo = ui.fileInput.files[0];
+
+    if (archivo.size > MAX_SIZE) {
+        showError("⚠️ El archivo es demasiado pesado. El límite es de 10 MB.");
+        return; // Detenemos todo aquí. No se envía nada al servidor.
+    }
+
+    // Reset UI
+    ui.resultsSection.classList.add('d-none');
+    ui.errorContainer.classList.add('d-none');
+    ui.progressContainer.classList.remove('d-none');
+    
+    ui.btnUpload.disabled = true;
+    ui.btnText.textContent = "Cargando...";
+    ui.btnSpinner.classList.remove('d-none');
+    
+    updateProgress(10, "Subiendo archivo...");
+
+    const formData = new FormData();
+    formData.append('archivo_pdf', archivo);
+
+    try {
+        const response = await fetch('/api/reporte/', { method: 'POST', body: formData });
+        const data = await response.json();
+
+        if (!response.ok) throw new Error(data.message || "Error al subir");
+
+        const taskId = data.task_id;
+        updateProgress(30, "Analizando PDF en el servidor...");
+        pollStatus(taskId);
+
+    } catch (error) {
+        showError(error.message);
+    }
+
+    function updateProgress(percent, text) {
+        ui.progressBar.style.width = percent + "%";
+        ui.percentText.textContent = percent + "%";
+        ui.statusText.textContent = text;
+    }
+
+    async function pollStatus(taskId) {
+        const interval = setInterval(async () => {
+            try {
+                const res = await fetch(`/api/status/${taskId}/`);
+                const task = await res.json();
+
+                if (task.status === 'SUCCESS') {
+                    clearInterval(interval);
+                    updateProgress(100, "¡Finalizado!");
+                    ui.progressBar.className = "progress-bar bg-success";
+                    await fetchAndFillData();
+                } 
+                else if (task.status === 'FAILURE') {
+                    clearInterval(interval);
+                    // 🛑 VALIDACIÓN 2: LEER ERROR DEL BACKEND
+                    // Aquí leemos el mensaje específico que manda Celery (ej: "No es un reporte válido")
+                    let mensajeError = task.error || "Error desconocido en el procesamiento.";
+                    
+                    // Limpiamos un poco el mensaje si viene sucio de Python
+                    if (mensajeError.includes("ValueError")) {
+                        mensajeError = mensajeError.replace("ValueError:", "").trim();
+                    }
+                    showError("❌ " + mensajeError);
+                } 
+                else {
+                    let w = parseInt(ui.progressBar.style.width);
+                    if (w < 90) updateProgress(w + 5, "Procesando semanas y salarios...");
+                }
+            } catch (e) {
+                clearInterval(interval);
+                showError("Error de conexión con el servidor.");
+            }
+        }, 1000);
+    }
+
+    async function fetchAndFillData() {
+        try {
+            const res = await fetch('/api/reporte/json/');
+            const data = await res.json();
+
+            // Populate Cards
+            ui.valSemanas.textContent = data.semanas_acumuladas;
+            const formatter = new Intl.NumberFormat('es-MX', { style: 'currency', currency: 'MXN' });
+            ui.valSalario.textContent = formatter.format(data.salario_promedio);
+
+            // Colores Dinámicos
+            if (data.derecho_a_pension) {
+                ui.valPension.textContent = "SI";
+                ui.cardPension.className = "card text-white bg-success h-100 shadow border-0";
+            } else {
+                ui.valPension.textContent = "NO";
+                ui.cardPension.className = "card text-white bg-danger h-100 shadow border-0";
+            }
+
+            if (data.conservacion_de_derechos) {
+                ui.valConservacion.textContent = "VIGENTE";
+                ui.cardConservacion.className = "card text-white bg-success h-100 shadow border-0";
+            } else {
+                ui.valConservacion.textContent = "VENCIDA";
+                ui.cardConservacion.className = "card text-white bg-warning h-100 shadow border-0";
+            }
+            ui.valSemanasRestantes.textContent = data.semanas_conservacion_de_derechos;
+
+            if (ui.lastUpdateLabel) {
+                ui.lastUpdateLabel.classList.remove('d-none');
+                if (ui.jsDate) {
+                    const now = new Date();
+                    ui.jsDate.textContent = now.toLocaleDateString() + ", " + now.toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+                } else {
+                     ui.lastUpdateLabel.innerHTML = '<i class="bi bi-clock-history"></i> Última actualización: Hace un momento';
+                }
+            }
+
+            setTimeout(() => {
+                ui.progressContainer.classList.add('d-none');
+                ui.resultsSection.classList.remove('d-none');
+                ui.btnUpload.disabled = false;
+                ui.btnText.textContent = "🚀 Procesar";
+                ui.btnSpinner.classList.add('d-none');
+            }, 500);
+
+        } catch (e) {
+            showError("No se pudieron cargar los datos finales.");
+        }
+    }
+
+    function showError(msg) {
+        ui.progressContainer.classList.add('d-none');
+        ui.errorContainer.classList.remove('d-none');
+        ui.errorMsg.textContent = msg; // Actualizamos el texto del error
+        ui.btnUpload.disabled = false;
+        ui.btnText.textContent = "Reintentar";
+        ui.btnSpinner.classList.add('d-none');
+    }
+});
+</script>
+{% endblock %}

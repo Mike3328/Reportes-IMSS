@@ -1,0 +1,7 @@
+# PostgreSQL
+# ------------------------------------------------------------------------------
+POSTGRES_HOST=postgres
+POSTGRES_PORT=5432
+POSTGRES_DB=reportes_imss
+POSTGRES_USER=KwekVoAtzVYQQEYFgZLmwOdRieRmYGjn
+POSTGRES_PASSWORD=iwjIDZhq5ptNohc5iAqxrAhIApPNoWTx8qZgd4eHwqJFgtevOVeeFmcGZZZ54DEw

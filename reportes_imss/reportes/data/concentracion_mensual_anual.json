@@ -1,0 +1,4557 @@
+{
+  "yoy_summary": {
+    "2026": {
+      "resumen_mensual": {
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 14,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 14,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 14,
+      "salario_promedio_del_anio": 0.0,
+      "dias_que_aportan_al_promedio": 14
+    },
+    "2025": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 28,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 0.0,
+      "dias_que_aportan_al_promedio": 365
+    },
+    "2024": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 29,
+          "dias_trabajados": 29,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 29,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 366,
+      "dias_trabajados": 366,
+      "salario_promedio_del_anio": 0.0,
+      "dias_que_aportan_al_promedio": 366
+    },
+    "2023": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 124.12,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 240.49,
+          "dias_que_aportan_al_promedio": 28,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 239.86,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 49.36,
+      "dias_que_aportan_al_promedio": 365
+    },
+    "2022": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 230.85,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 230.85,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 111.7,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 180.68,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 180.68,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 151.54,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 180.68,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 180.68,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 180.68,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 180.68,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 180.68,
+          "dias_que_aportan_al_promedio": 28,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 180.68,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 180.73,
+      "dias_que_aportan_al_promedio": 365
+    },
+    "2021": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 165.87,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 82.93,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 10.45,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 141.61,
+          "dias_que_aportan_al_promedio": 31,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 30,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 33.79,
+      "dias_que_aportan_al_promedio": 275
+    },
+    "2020": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 80.08,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 130.65,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 130.65,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 130.65,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 130.65,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 130.65,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 130.65,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 46.36,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 4.3,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 129.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 29,
+          "dias_trabajados": 29,
+          "salario_promedio_del_mes": 106.68,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 128.79,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 366,
+      "dias_trabajados": 366,
+      "salario_promedio_del_anio": 106.67,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2019": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 109.5,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 109.5,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 109.5,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 109.5,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 109.5,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 113.02,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 109.33,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 38.79,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 67.78,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2018": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 71.81,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 92.75,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 92.75,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 92.75,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 92.75,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 92.75,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 92.75,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 92.75,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 92.75,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 92.75,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 3.31,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 76.23,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2017": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 344.72,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 366.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 366.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 365.32,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 365.32,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 290.51,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 290.51,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 218.12,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 218.12,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 204.37,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 204.15,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 269.72,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2016": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 171.05,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 171.05,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 221.55,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 288.97,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 148.72,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 118.07,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 172.22,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 172.22,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 80.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 76.78,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 29,
+          "dias_trabajados": 29,
+          "salario_promedio_del_mes": 80.17,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 80.17,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 366,
+      "dias_trabajados": 366,
+      "salario_promedio_del_anio": 148.46,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2015": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 76.78,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 76.78,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 131.8,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 131.8,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 76.78,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 76.78,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 78.41,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 78.41,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 76.78,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 56.97,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 45.15,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 75.99,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2014": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 99.98,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 99.98,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 99.98,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 53.32,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 66.65,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 43.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 28.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 289.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 289.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 289.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 112.69,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2013": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 289.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 289.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 289.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 263.79,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 253.1,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2012": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 29,
+          "dias_trabajados": 29,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 366,
+      "dias_trabajados": 366,
+      "salario_promedio_del_anio": 237.96,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2011": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 237.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 227.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 306.73,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 306.73,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 306.73,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 306.73,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 306.73,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 306.73,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 295.45,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 276.05,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2010": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 229.91,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 229.91,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 229.91,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 229.91,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 229.91,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 229.91,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 229.91,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 217.25,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 385.17,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 385.17,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 97.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 97.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 233.38,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2009": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 97.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 97.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 97.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 97.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 97.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 97.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 97.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 97.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 97.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 97.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 65.26,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 86.73,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2008": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 44.76,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 77.08,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 56.53,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 47.24,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 77.08,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 77.08,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 29,
+          "dias_trabajados": 29,
+          "salario_promedio_del_mes": 77.08,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 77.08,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 366,
+      "dias_trabajados": 366,
+      "salario_promedio_del_anio": 44.44,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2007": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 54.7,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 4.65,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2006": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 6.38,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 0.54,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2005": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 197.7,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 197.7,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 198.41,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 198.41,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 200.25,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 200.25,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 197.7,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 197.7,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 215.43,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 215.43,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 197.98,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 197.98,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 201.26,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2004": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 29,
+          "dias_trabajados": 29,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 366,
+      "dias_trabajados": 366,
+      "salario_promedio_del_anio": 0.0,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2003": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.0,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 70.86,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2002": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 287.39,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2001": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 287.39,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "2000": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 287.39,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 335.56,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 394.06,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 29,
+          "dias_trabajados": 29,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 366,
+      "dias_trabajados": 366,
+      "salario_promedio_del_anio": 275.13,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1999": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 186.49,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1998": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 186.49,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1997": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.49,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 186.84,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.83,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 186.84,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.83,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.83,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 186.84,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.84,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 186.84,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.84,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 186.84,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 186.84,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 186.81,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1996": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 187.05,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 187.05,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 187.05,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 187.05,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 187.04,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 187.04,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 187.05,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 187.05,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 187.05,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 187.05,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 29,
+          "dias_trabajados": 29,
+          "salario_promedio_del_mes": 187.06,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 187.06,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 366,
+      "dias_trabajados": 366,
+      "salario_promedio_del_anio": 187.05,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1995": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 75.07,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 75.07,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 71.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 71.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 76.69,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 76.69,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 74.1,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 74.1,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 76.04,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 76.04,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 71.57,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 71.57,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 74.13,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1994": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 67.58,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 67.58,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 74.46,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 74.46,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 66.01,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 66.01,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 57.86,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1993": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 53.59,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 53.59,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 51.63,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 48.13,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 46.2,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 48.06,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1992": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 29,
+          "dias_trabajados": 29,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 366,
+      "dias_trabajados": 366,
+      "salario_promedio_del_anio": 42.4,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1991": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 42.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 40.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 37.84,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 37.84,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 37.84,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 37.84,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 33.87,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 32.43,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 32.43,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 32.43,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 32.43,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 32.43,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 35.91,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1990": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 31.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 31.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 31.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 27.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 27.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 27.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 27.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 27.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 27.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 27.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 27.45,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 27.37,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 28.51,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1989": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 27.13,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 24.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 24.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 24.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 24.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 24.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 23.46,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 23.46,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 23.46,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 23.46,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 23.46,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 23.46,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 24.37,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1988": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 14.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 14.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 14.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 14.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 14.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 14.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 14.48,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 10.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 9.41,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 9.41,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 29,
+          "dias_trabajados": 29,
+          "salario_promedio_del_mes": 9.11,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 9.11,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 366,
+      "dias_trabajados": 366,
+      "salario_promedio_del_anio": 12.45,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1987": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 7.11,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 6.6,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 6.6,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 5.27,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 5.27,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 5.27,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 4.28,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 4.28,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 4.28,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 5.78,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 6.21,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 5.27,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 5.52,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1986": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 2.9,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 2.9,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 2.53,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 2.35,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 2.35,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 2.35,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 2.35,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 1.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 1.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 1.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 1.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 1.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 2.26,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1985": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 1.42,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 1.42,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 1.42,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 1.42,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 1.42,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 1.42,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 1.4,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 1.21,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 1.21,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 1.21,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 1.21,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 1.24,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 1.33,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1984": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.92,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.92,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.92,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.92,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.92,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.92,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.83,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.8,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.8,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.46,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 29,
+          "dias_trabajados": 29,
+          "salario_promedio_del_mes": 0.46,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 366,
+      "dias_trabajados": 366,
+      "salario_promedio_del_anio": 0.79,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1983": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.96,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.97,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.88,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.61,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.53,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "5": {
+          "mes": 5,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.53,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "4": {
+          "mes": 4,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.53,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "3": {
+          "mes": 3,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.53,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "2": {
+          "mes": 2,
+          "dias_del_mes": 28,
+          "dias_trabajados": 28,
+          "salario_promedio_del_mes": 0.38,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "1": {
+          "mes": 1,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.36,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      },
+      "dias_del_anio": 365,
+      "dias_trabajados": 365,
+      "salario_promedio_del_anio": 0.63,
+      "dias_que_aportan_al_promedio": 0
+    },
+    "1982": {
+      "resumen_mensual": {
+        "12": {
+          "mes": 12,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.56,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "11": {
+          "mes": 11,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.29,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "10": {
+          "mes": 10,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.25,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "9": {
+          "mes": 9,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.25,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "8": {
+          "mes": 8,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.25,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "7": {
+          "mes": 7,
+          "dias_del_mes": 31,
+          "dias_trabajados": 31,
+          "salario_promedio_del_mes": 0.25,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        },
+        "6": {
+          "mes": 6,
+          "dias_del_mes": 30,
+          "dias_trabajados": 30,
+          "salario_promedio_del_mes": 0.25,
+          "dias_que_aportan_al_promedio": 0,
+          "patrones": []
+        }
+      }
+    }
+  },
+  "conservacion_de_derechos": true,
+  "semanas_conservacion_de_derechos": 250,
+  "salario_promedio": 55,
+  "semanas_acumuladas": 2280,
+  "derecho_a_pension": true
+}

@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container mt-5">
+    
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h1 class="fw-bold mb-0">📊 Tablero de Pensiones IMSS</h1>
+            {% if existe_reporte and ultima_actualizacion %}
+                <small class="text-muted">
+                    <i class="bi bi-clock-history"></i> Última actualización: {{ ultima_actualizacion|date:"d M Y, H:i" }}
+                </small>
+            {% endif %}
+        </div>
+        
+        {% if existe_reporte %}
+            <a href="{% url 'descargar_excel' %}" class="btn btn-success btn-lg shadow">
+                <i class="bi bi-file-earmark-excel"></i> Descargar Excel Final
+            </a>
+        {% endif %}
+    </div>
+
+    <div class="card shadow-sm mb-4 border-light bg-light">
+        <div class="card-body">
+            <h5 class="card-title text-secondary mb-3">
+                <i class="bi bi-cloud-upload"></i> Cargar Nuevo Análisis
+            </h5>
+            
+            <form method="post" enctype="multipart/form-data" class="row g-3">
+                {% csrf_token %}
+                
+                <div class="col-md-9">
+                    <label for="{{ form.archivo_pdf.id_for_label }}" class="form-label fw-bold text-muted small">
+                        Selecciona tu reporte (PDF)
+                    </label>
+                    
+                    {{ form.archivo_pdf }}
+                    
+                    {% if form.archivo_pdf.errors %}
+                        <div class="text-danger mt-1 small">
+                            {% for error in form.archivo_pdf.errors %}
+                                <i class="bi bi-exclamation-circle-fill"></i> {{ error }}
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+                </div>
+
+                <div class="col-md-3">
+                    <label class="form-label d-none d-md-block">&nbsp;</label>
+                    <button type="submit" class="btn btn-primary w-100 fw-bold">
+                        🚀 Procesar
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    {% if existe_reporte %}
+    <div class="row g-4 mb-5">
+        
+        <div class="col-md-3">
+            <div class="card text-white bg-primary h-100 shadow border-0">
+                <div class="card-header bg-primary border-bottom border-light border-opacity-25">Semanas Cotizadas</div>
+                <div class="card-body text-center d-flex flex-column justify-content-center">
+                    <h2 class="display-4 fw-bold">{{ semanas_acumuladas }}</h2>
+                    <p class="card-text opacity-75">Semanas Totales</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white bg-info h-100 shadow border-0">
+                <div class="card-header bg-info border-bottom border-light border-opacity-25">Salario Promedio (1750 Sem)</div>
+                <div class="card-body text-center d-flex flex-column justify-content-center">
+                    <h2 class="display-6 fw-bold">${{ salario_promedio }}</h2>
+                    <p class="card-text opacity-75">MXN Diarios</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white {% if derecho_a_pension %}bg-success{% else %}bg-danger{% endif %} h-100 shadow border-0">
+                <div class="card-header border-bottom border-light border-opacity-25">Derecho a Pensión</div>
+                <div class="card-body text-center d-flex flex-column justify-content-center">
+                    <h2 class="display-6 fw-bold">
+                        {% if derecho_a_pension %}SI{% else %}NO{% endif %}
+                    </h2>
+                    <p class="card-text opacity-75">Mayor a 500 semanas</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-white {% if conservacion_derechos %}bg-success{% else %}bg-warning{% endif %} h-100 shadow border-0">
+                <div class="card-header border-bottom border-light border-opacity-25">Conservación Derechos</div>
+                <div class="card-body text-center d-flex flex-column justify-content-center">
+                    <h3 class="fw-bold">
+                        {% if conservacion_derechos %}VIGENTE{% else %}VENCIDA{% endif %}
+                    </h3>
+                    <p class="card-text opacity-75">{{ semanas_conservacion }} semanas restantes</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    {% else %}
+        <div class="alert alert-warning text-center p-5 shadow-sm" role="alert">
+            <h4 class="alert-heading">⚠️ No hay datos procesados</h4>
+            <p>Sube un archivo PDF arriba para generar tu primer reporte.</p>
+            </div>
+    {% endif %}
+
+</div>
+{% endblock %}
