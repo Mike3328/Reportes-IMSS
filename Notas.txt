@@ -1,0 +1,8 @@
+Crear el requirements 
+La salida del cookiecutter tiene que ser un servidor
+Integrar todo en una view de Django. 
+Bajar postman para manejar la API
+Ejecutar en Docker
+
+Con respecto de la creación de los reportes:
+Si la persona tuvo dos trabajos durante el mismo periodo, no hace dos periodos o dos tablas, sino que une los salarios del periodo donde tuvo ambos trabajos. Es decir, si la persona tuvo dos trabajos en tal periodo, en ese periodo se sumará el salario del trabajo A más el salario del trabajo B, hasta una nueva baja o alta. 

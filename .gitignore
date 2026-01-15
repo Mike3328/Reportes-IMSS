@@ -1,0 +1,36 @@
+# Ignorar entorno virtual (donde sea que esté)
+myvenv/
+venv/
+.env
+.venv/
+
+# Ignorar archivos compilados de Python
+__pycache__/
+*.pyc
+
+# Ignorar datos generados y reportes temporales
+reportes/*.csv
+reportes/*.txt
+reportes/*.xlsx
+reportes/*.pdf
+reportes/*.json
+
+# Ignorar base de datos local (si usas sqlite)
+*.sqlite3
+
+# Ignorar configuración local de IDEs
+.vscode/
+.idea/
+.DS_Store
+
+# Ignorar archivos temporales de Celery
+celerybeat-schedule
+celerybeat.pid
+
+# Django media (si aplica)
+media/
+staticfiles/
+
+# ... tus otras reglas ...
+reportes_imss.worktrees/
+*.worktrees/
