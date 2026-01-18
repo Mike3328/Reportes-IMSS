@@ -27,6 +27,7 @@
             </h5>
             
             <form id="uploadForm" class="row g-3 align-items-end">
+                {% csrf_token %}
                 <div class="col-md-9">
                     <label for="pdfFile" class="form-label fw-bold text-muted small">Selecciona tu reporte (PDF)</label>
                     <input class="form-control" type="file" id="pdfFile" accept=".pdf" required>
@@ -186,9 +187,17 @@ document.getElementById('uploadForm').addEventListener('submit', async function(
     const formData = new FormData();
     formData.append('archivo_pdf', archivo);
 
+    const csrfToken = document.querySelector('[name=csrfmiddlewaretoken]').value;
+
     try {
         // 1. Subida inicial (POST)
-        const response = await fetch('/api/reporte/', { method: 'POST', body: formData });
+        const response = await fetch('/api/reporte/', { 
+            method: 'POST', 
+            body: formData,
+            headers: {
+                    'X-CSRFToken': csrfToken
+            } 
+        });
         const data = await response.json();
 
         if (!response.ok) throw new Error(data.message || "Error al subir");

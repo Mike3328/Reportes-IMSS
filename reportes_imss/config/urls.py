@@ -9,11 +9,13 @@ from django.views.generic import TemplateView
 from drf_spectacular.views import SpectacularAPIView
 from drf_spectacular.views import SpectacularSwaggerView
 from rest_framework.authtoken.views import obtain_auth_token
-from reportes.views import dashboard, descargar_excel, upload_reporte_api, check_task_status, get_reporte_excel, get_reporte_json
+from reportes.views import dashboard, upload_reporte_api, check_task_status, get_reporte_excel, get_reporte_json
+from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 
 urlpatterns = [
+    path('api/schema/', SpectacularAPIView.as_view(), name='schema'),
+    path('api/docs/', SpectacularSwaggerView.as_view(url_name='schema'), name='swagger-ui'),
     path("reportes/", dashboard, name="dashboard"),
-    path("reportes/descargar/", descargar_excel, name="descargar_excel"),
     path("api/reporte/", upload_reporte_api, name="api_reporte"),
     path("api/status/<str:task_id>/", check_task_status, name="api_check_status"),
     path("api/reporte/<str:uid>/json/", get_reporte_json, name="api_get_json"),

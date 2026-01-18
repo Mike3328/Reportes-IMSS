@@ -13,95 +13,51 @@ from django.views.decorators.csrf import csrf_exempt
 from .tasks import procesar_reporte_imss
 from celery.result import AsyncResult
 import uuid
+from drf_spectacular.utils import extend_schema, OpenApiParameter, OpenApiTypes
+from rest_framework.decorators import api_view, parser_classes
+from rest_framework.parsers import MultiPartParser
+from rest_framework.response import Response
+
 
 @login_required
 def dashboard(request):
     """
-    Muestra el tablero, maneja la subida, valida y EJECUTA el pipeline.
+    Muestra el tablero limpio. 
+    Ya no carga datos antiguos. Toda la interacción es vía AJAX.
     """
-    base_dir = settings.BASE_DIR
-    data_dir = os.path.join(base_dir, "reportes", "data")
-    json_path = os.path.join(data_dir, "concentracion_mensual_anual.json")
-    
-    if not os.path.exists(data_dir):
-        os.makedirs(data_dir)
+    # Solo inicializamos el formulario vacío
+    form = UploadFileForm()
 
-    if request.method == 'POST':
-        form = UploadFileForm(request.POST, request.FILES)
-        if form.is_valid():
-            # 1. Generar UID único para esta ejecución
-            report_uid = str(uuid.uuid4())
-
-            # 2. Definir carpeta aislada: /media/reportes/{uid}/
-            base_report_dir = os.path.join(settings.MEDIA_ROOT, 'reportes', report_uid)
-            if not os.path.exists(base_report_dir):
-                os.makedirs(base_report_dir)
-
-            # 3. Guardar el archivo fuente en su carpeta privada
-            archivo = request.FILES['archivo_pdf']
-            ruta_destino = os.path.join(base_report_dir, "fuente.pdf")
-            
-            with open(ruta_destino, 'wb+') as destination:
-                for chunk in archivo.chunks():
-                    destination.write(chunk)
-            
-            # 4. EJECUCIÓN DEL PIPELINE ETL
-            try:
-                # Disparamos la tarea de Celery pasando el UID
-                # Usamos .delay para que sea asíncrono y no congele el navegador
-                procesar_reporte_imss.delay(uid=report_uid)
-                
-                messages.success(request, f"✅ Reporte recibido (ID: {report_uid}). Procesando en segundo plano...")
-                
-            except Exception as e:
-                messages.error(request, f"⚠️ Error al iniciar proceso: {str(e)}")
-            
-            return redirect('dashboard')
-    else:
-        form = UploadFileForm()
-
-    # 3. Renderizado de Datos (Lectura del JSON resultante)
-    context = {"form": form}
-    
-    if os.path.exists(json_path):
-        try:
-            with open(json_path, 'r', encoding='utf-8') as f:
-                data = json.load(f)
-            
-            # Timestamp para feedback visual
-            timestamp = os.path.getmtime(json_path)
-            fecha_actualizacion = datetime.datetime.fromtimestamp(timestamp)
-            
-            context.update({
-                "semanas_acumuladas": data.get("semanas_acumuladas", 0),
-                "derecho_a_pension": data.get("derecho_a_pension", False),
-                "conservacion_derechos": data.get("conservacion_de_derechos", False),
-                "salario_promedio": data.get("salario_promedio", 0),
-                "semanas_conservacion": data.get("semanas_conservacion_de_derechos", 0),
-                "existe_reporte": True,
-                "ultima_actualizacion": fecha_actualizacion
-            })
-        except Exception as e:
-            context["error"] = f"Error leyendo datos: {e}"
-    else:
-        context["existe_reporte"] = False
+    # El contexto inicia "vacío" de datos, esperando que el usuario suba algo
+    context = {
+        "form": form,
+        "existe_reporte": False, # Forzamos a que inicie oculto
+        "ultima_actualizacion": None
+    }
         
     return render(request, "reportes/dashboard.html", context)
-
-@login_required
-def descargar_excel(request):
-    """
-    Envía el archivo final.xlsx al navegador para su descarga.
-    """
-    excel_path = os.path.join(settings.BASE_DIR, "reportes", "data", "final.xlsx")
-    
-    if os.path.exists(excel_path):
-        response = FileResponse(open(excel_path, 'rb'), as_attachment=True, filename='Calculo_Pension.xlsx')
-        return response
-    else:
-        raise Http404("El archivo Excel no existe.")
     
 
+@extend_schema(
+    summary="Subir PDF de Semanas Cotizadas",
+    description="Recibe el PDF, genera un UUID y lanza la tarea asíncrona.",
+    request={
+        'multipart/form-data': {
+            'type': 'object',
+            'properties': {
+                'archivo_pdf': {
+                    'type': 'string',
+                    'format': 'binary',
+                    'description': 'Archivo PDF del IMSS (Max 10MB)'
+                }
+            },
+            'required': ['archivo_pdf']
+        }
+    },
+    responses={202: OpenApiTypes.OBJECT, 400: OpenApiTypes.OBJECT}
+)
+@api_view(['POST'])
+@parser_classes([MultiPartParser])
 @csrf_exempt
 def upload_reporte_api(request):
     if request.method == 'POST':
@@ -171,6 +127,15 @@ def check_task_status(request, task_id):
         
     return JsonResponse(response)
 
+
+@extend_schema(
+    summary="Obtener Resultados JSON",
+    parameters=[
+        OpenApiParameter(name='uid', description='UUID del reporte', required=True, type=str, location=OpenApiParameter.PATH)
+    ],
+    responses={200: OpenApiTypes.OBJECT}
+)
+@api_view(['GET'])
 def get_reporte_json(request, uid):  # <--- Recibimos el UID de la URL
     """
     GET /api/reporte/<uid>/json/
@@ -196,8 +161,15 @@ def get_reporte_json(request, uid):  # <--- Recibimos el UID de la URL
             "uid_solicitado": uid
         }, status=404)
 
-# reportes/views.py
 
+@extend_schema(
+    summary="Descargar Excel",
+    parameters=[
+        OpenApiParameter(name='uid', description='UUID del reporte', required=True, type=str, location=OpenApiParameter.PATH)
+    ],
+    responses={(200, 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'): OpenApiTypes.BINARY}
+)
+@api_view(['GET'])
 def get_reporte_excel(request, uid):
     """
     GET /api/reporte/<uid>/excel/
